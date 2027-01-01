@@ -95,7 +95,7 @@
     "@graphql-codegen/typescript-apollo-angular": "6.0.0",
     "@graphql-codegen/typescript-operations": "7.0.3",
     "@tailwindcss/postcss": "4.3.5",
-    "@vitest/coverage-v8": "4.1.11",
+    "@vitest/coverage-v8": "5.1.2",
     "angular-eslint": "22.8.0",
     "eslint": "10.16.0",
     "eslint-config-prettier": "10.1.9",
