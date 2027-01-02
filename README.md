@@ -33,6 +33,7 @@ The dev server starts at `http://localhost:4200`.
 - **npm** 10+
 - **OctoMesh Platform** (Identity Server, API, Asset Services) running locally or accessible
 - **octo-cli** for tenant management scripts
+- **.NET SDK 11** (`global.json` selects 11.0.100 or a later 11.0 feature band) only for Construction Kit projects you add to the solution (`net11.0`, `Directory.Build.props`); the Angular app needs no .NET. The `Meshmakers.Octo.*` `0.1.*` packages ship for `net11.0` only (NU1202 on older targets)
 
 ## Local Development
 
